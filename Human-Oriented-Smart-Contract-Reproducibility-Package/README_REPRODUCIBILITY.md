@@ -26,9 +26,11 @@ The output directory must not already exist. The command operates on the archive
 
 ## Run protocol
 
-Each independent run contains 15 workloads and 4 operations, giving 60 workload-operation combinations. Each combination has 10 warmups and 100 measured iterations, for 6,000 measured observations per run. Ten separate process executions are the independent replication units.
+Each independent run contains 15 workloads and 4 operations, giving 60 workload-operation combinations. Each combination has 10 warmups and 100 measured iterations, for 6,000 measured observations per run. Ten separate process executions constitute the independent replication units.
 
-The aggregation uses the median of each run-level median. Bootstrap confidence intervals resample the ten run-level estimates, not the within-run observations. Paired growth ratios preserve within-run pairing.
+For each workload-operation combination, the primary estimate is the median of the ten independent run-level medians. Its 95% confidence interval is calculated using a percentile bootstrap with 10,000 replicates, resampling the ten run-level medians. The 2.5th and 97.5th percentiles are calculated using linear interpolation (Type 7 quantiles).
+
+Paired growth ratios are calculated within corresponding runs before aggregation. Their median and 95% bootstrap confidence intervals preserve the pairing between runs.
 
 ## Scope boundaries
 
