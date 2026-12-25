@@ -1,0 +1,21 @@
+variant,measure,measure_label,independent_runs,mean_us,sample_sd_us,ci95_lower_us,ci95_upper_us,degrees_of_freedom,t_critical
+S1,canonical_median_us,Canonical serialization,10,810.427450,128.626807,718.413376,902.441524,9,2.2621571627
+S1,structural_median_us,Structural validation,10,14.858100,3.921702,12.052684,17.663516,9,2.2621571627
+S1,legal_median_us,Constraint validation,10,5.161950,1.975339,3.748878,6.575022,9,2.2621571627
+S1,generation_median_us,Solidity generation,10,548.175800,179.782924,419.566844,676.784756,9,2.2621571627
+S2,canonical_median_us,Canonical serialization,10,1891.635400,711.096506,1382.947604,2400.323196,9,2.2621571627
+S2,structural_median_us,Structural validation,10,35.622450,13.771119,25.771185,45.473715,9,2.2621571627
+S2,legal_median_us,Constraint validation,10,7.545950,3.033467,5.375939,9.715961,9,2.2621571627
+S2,generation_median_us,Solidity generation,10,1495.441000,641.062784,1036.852310,1954.029690,9,2.2621571627
+S3,canonical_median_us,Canonical serialization,10,3141.381550,589.753658,2719.497198,3563.265902,9,2.2621571627
+S3,structural_median_us,Structural validation,10,47.988450,5.760272,43.867799,52.109101,9,2.2621571627
+S3,legal_median_us,Constraint validation,10,7.538300,3.085100,5.331353,9.745247,9,2.2621571627
+S3,generation_median_us,Solidity generation,10,3215.399900,474.798187,2875.749738,3555.050062,9,2.2621571627
+S4,canonical_median_us,Canonical serialization,10,5519.927700,448.858328,5198.833795,5841.021605,9,2.2621571627
+S4,structural_median_us,Structural validation,10,103.518650,32.401184,80.340239,126.697061,9,2.2621571627
+S4,legal_median_us,Constraint validation,10,10.793000,4.042298,7.901315,13.684685,9,2.2621571627
+S4,generation_median_us,Solidity generation,10,8399.399250,928.958516,7734.862360,9063.936140,9,2.2621571627
+S5,canonical_median_us,Canonical serialization,10,10593.924400,1304.540481,9660.712358,11527.136442,9,2.2621571627
+S5,structural_median_us,Structural validation,10,150.186900,23.232036,133.567703,166.806097,9,2.2621571627
+S5,legal_median_us,Constraint validation,10,15.718100,5.131576,12.047191,19.389009,9,2.2621571627
+S5,generation_median_us,Solidity generation,10,22648.845950,1788.545780,21369.397374,23928.294526,9,2.2621571627

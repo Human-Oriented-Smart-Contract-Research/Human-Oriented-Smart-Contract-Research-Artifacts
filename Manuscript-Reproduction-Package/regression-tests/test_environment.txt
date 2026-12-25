@@ -1,0 +1,16 @@
+Regression-test environment
+===========================
+
+Python: 3.12.3
+pytest: 9.2.0
+Platform: Linux x86_64
+Test command: python -m pytest prototype/tests/ -v
+
+Source snapshot:
+Git commit: 2dc126306ff4e7f3bfb419790eaacf79d83fd4a1
+Snapshot date: 2026-12-02
+
+Verification:
+30 tests collected
+30 tests passed
+0 tests failed
