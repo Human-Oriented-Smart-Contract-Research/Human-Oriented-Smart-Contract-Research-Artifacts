@@ -1,0 +1,37 @@
+{
+  "cpu_count": 4,
+  "execution_order_seed": 2075331946,
+  "independent_process": true,
+  "machine": "x86_64",
+  "measured_iterations_per_combination": 100,
+  "package_versions": {
+    "numpy": "1.26.4",
+    "py-solc-x": null,
+    "pytest": null,
+    "scipy": "1.11.4",
+    "solc": null
+  },
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "protocol_defaults_used": true,
+  "python_executable": "/usr/bin/python3",
+  "python_version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "repository_branch": "tosem-rq2-v2-processing-scalability",
+  "repository_revision": "d20bdd2e683d04355cc868c70196ec315ded62f9",
+  "repository_status_porcelain": "M prototype/src/legal_rules.py\n M prototype/src/solidity_generator.py\n M prototype/tests/test_legal_validator.py\n M prototype/tests/test_solidity_generator.py\n?? experiments/scalability_v2/",
+  "run_id": "tosem-v2-20261201-r02",
+  "source_sha256": {
+    "experiments/scalability_v2/benchmark_runner.py": "fd2cf07bc1939b2089c2eca878bae315d578bbced2cb067550b442640a83bb26",
+    "experiments/scalability_v2/workload_generator.py": "6e15aac5eb0edbfe16634c90a77602c1478a6c628f8c6f2e532fb755baf74519",
+    "prototype/src/crcf_case.py": "23bb5aa51b073245c12f2d1dc4ca28247e595d06ead6a1589ebf589e83de635e",
+    "prototype/src/legal_rules.py": "154152aa4ba7ab04dc171588a2de6f4fd0fb226b18abc5f22d436ffeb66b16e9",
+    "prototype/src/legal_validator.py": "ef802b212e71d6be2ccbf608b161b0f737133de9b520925cb0dfcc9baa964b2f",
+    "prototype/src/solidity_generator.py": "305e4c25ebd114d3a400ded56b3caeb88e5c94eb714a4be104cb0aa49d36677a",
+    "prototype/src/specification.py": "8c1e78088403ce0fdf5183d9eecfea429bf309448ee2fce37b6e79474168eb59",
+    "prototype/src/validator.py": "aa8546d6acac11069db21ad471ab10175d353a15bbc2f32b09df23c71ee229f3"
+  },
+  "system": "Linux",
+  "timestamp_utc": "2026-12-01T15:26:40.621457+00:00",
+  "warmups_per_combination": 10,
+  "workload_seed": 20261201
+}

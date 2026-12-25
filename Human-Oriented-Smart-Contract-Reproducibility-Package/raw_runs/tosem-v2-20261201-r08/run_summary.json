@@ -1,0 +1,1168 @@
+{
+  "actual_successful_measured_observations": 6000,
+  "combination_count": 60,
+  "combination_summaries": [
+    {
+      "family": "C",
+      "level": 0,
+      "max_ns": 49767,
+      "mean_ns": 35512.61,
+      "median_ns": 34467.0,
+      "min_ns": 33160,
+      "n": 100,
+      "operation": "structural_validation",
+      "p95_nearest_rank_ns": 46808,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 3476.397336658057,
+      "workload_id": "C-add-000"
+    },
+    {
+      "family": "B",
+      "level": 10,
+      "max_ns": 58306,
+      "mean_ns": 42565.61,
+      "median_ns": 41497.5,
+      "min_ns": 39788,
+      "n": 100,
+      "operation": "structural_validation",
+      "p95_nearest_rank_ns": 46160,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 3271.749582595239,
+      "workload_id": "B-add-010"
+    },
+    {
+      "family": "C",
+      "level": 100,
+      "max_ns": 2364876,
+      "mean_ns": 1727635.64,
+      "median_ns": 1843913.0,
+      "min_ns": 888762,
+      "n": 100,
+      "operation": "solidity_source_generation",
+      "p95_nearest_rank_ns": 2070652,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 314567.71690566535,
+      "workload_id": "C-add-100"
+    },
+    {
+      "family": "B",
+      "level": 100,
+      "max_ns": 112694,
+      "mean_ns": 92587.39,
+      "median_ns": 91648.0,
+      "min_ns": 83861,
+      "n": 100,
+      "operation": "structural_validation",
+      "p95_nearest_rank_ns": 101323,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 4323.635023456606,
+      "workload_id": "B-add-100"
+    },
+    {
+      "family": "A",
+      "level": 25,
+      "max_ns": 47361,
+      "mean_ns": 33543.41,
+      "median_ns": 37954.0,
+      "min_ns": 17860,
+      "n": 100,
+      "operation": "structural_validation",
+      "p95_nearest_rank_ns": 39297,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 8718.469908032757,
+      "workload_id": "A-add-025-seed-20261201"
+    },
+    {
+      "family": "C",
+      "level": 25,
+      "max_ns": 106270,
+      "mean_ns": 27588.91,
+      "median_ns": 22167.5,
+      "min_ns": 20728,
+      "n": 100,
+      "operation": "structural_validation",
+      "p95_nearest_rank_ns": 45482,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 13807.078858613788,
+      "workload_id": "C-add-025"
+    },
+    {
+      "family": "B",
+      "level": 25,
+      "max_ns": 2560722,
+      "mean_ns": 1362985.2,
+      "median_ns": 1232878.5,
+      "min_ns": 1026739,
+      "n": 100,
+      "operation": "canonical_serialization",
+      "p95_nearest_rank_ns": 2129969,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 336857.0623604935,
+      "workload_id": "B-add-025"
+    },
+    {
+      "family": "B",
+      "level": 25,
+      "max_ns": 30218,
+      "mean_ns": 7312.26,
+      "median_ns": 6468.0,
+      "min_ns": 6163,
+      "n": 100,
+      "operation": "legal_validation",
+      "p95_nearest_rank_ns": 13605,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 3137.369510731671,
+      "workload_id": "B-add-025"
+    },
+    {
+      "family": "B",
+      "level": 10,
+      "max_ns": 20496,
+      "mean_ns": 7156.44,
+      "median_ns": 6061.0,
+      "min_ns": 5580,
+      "n": 100,
+      "operation": "legal_validation",
+      "p95_nearest_rank_ns": 14828,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 3160.9936179830056,
+      "workload_id": "B-add-010"
+    },
+    {
+      "family": "B",
+      "level": 0,
+      "max_ns": 49858,
+      "mean_ns": 17263.83,
+      "median_ns": 16183.0,
+      "min_ns": 15830,
+      "n": 100,
+      "operation": "structural_validation",
+      "p95_nearest_rank_ns": 23392,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 4285.042840220533,
+      "workload_id": "B-add-000"
+    },
+    {
+      "family": "A",
+      "level": 50,
+      "max_ns": 74130,
+      "mean_ns": 22658.45,
+      "median_ns": 19700.0,
+      "min_ns": 19027,
+      "n": 100,
+      "operation": "structural_validation",
+      "p95_nearest_rank_ns": 41186,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 9085.37571853634,
+      "workload_id": "A-add-050-seed-20261201"
+    },
+    {
+      "family": "C",
+      "level": 100,
+      "max_ns": 35581,
+      "mean_ns": 10524.2,
+      "median_ns": 8859.0,
+      "min_ns": 8454,
+      "n": 100,
+      "operation": "legal_validation",
+      "p95_nearest_rank_ns": 23048,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 4970.787235174499,
+      "workload_id": "C-add-100"
+    },
+    {
+      "family": "A",
+      "level": 10,
+      "max_ns": 27960,
+      "mean_ns": 7820.77,
+      "median_ns": 5528.0,
+      "min_ns": 5184,
+      "n": 100,
+      "operation": "legal_validation",
+      "p95_nearest_rank_ns": 18216,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 5079.584729815395,
+      "workload_id": "A-add-010-seed-20261201"
+    },
+    {
+      "family": "B",
+      "level": 0,
+      "max_ns": 1961056,
+      "mean_ns": 918775.36,
+      "median_ns": 870679.5,
+      "min_ns": 761969,
+      "n": 100,
+      "operation": "canonical_serialization",
+      "p95_nearest_rank_ns": 1247030,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 174091.48941617398,
+      "workload_id": "B-add-000"
+    },
+    {
+      "family": "C",
+      "level": 25,
+      "max_ns": 25862,
+      "mean_ns": 8639.23,
+      "median_ns": 6073.5,
+      "min_ns": 5742,
+      "n": 100,
+      "operation": "legal_validation",
+      "p95_nearest_rank_ns": 17709,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 4654.8148502384065,
+      "workload_id": "C-add-025"
+    },
+    {
+      "family": "A",
+      "level": 10,
+      "max_ns": 52090,
+      "mean_ns": 19759.74,
+      "median_ns": 16881.5,
+      "min_ns": 15832,
+      "n": 100,
+      "operation": "structural_validation",
+      "p95_nearest_rank_ns": 43196,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 8341.12253015326,
+      "workload_id": "A-add-010-seed-20261201"
+    },
+    {
+      "family": "B",
+      "level": 50,
+      "max_ns": 94525,
+      "mean_ns": 45937.82,
+      "median_ns": 33287.5,
+      "min_ns": 30025,
+      "n": 100,
+      "operation": "structural_validation",
+      "p95_nearest_rank_ns": 81995,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 19745.20977958958,
+      "workload_id": "B-add-050"
+    },
+    {
+      "family": "A",
+      "level": 0,
+      "max_ns": 2020074,
+      "mean_ns": 1007776.67,
+      "median_ns": 940601.0,
+      "min_ns": 747409,
+      "n": 100,
+      "operation": "canonical_serialization",
+      "p95_nearest_rank_ns": 1571510,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 239295.2716476241,
+      "workload_id": "A-add-000-seed-20261201"
+    },
+    {
+      "family": "C",
+      "level": 10,
+      "max_ns": 3096639,
+      "mean_ns": 1309061.87,
+      "median_ns": 1196996.5,
+      "min_ns": 854508,
+      "n": 100,
+      "operation": "canonical_serialization",
+      "p95_nearest_rank_ns": 1925064,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 425345.06508705637,
+      "workload_id": "C-add-010"
+    },
+    {
+      "family": "B",
+      "level": 0,
+      "max_ns": 27519,
+      "mean_ns": 10527.03,
+      "median_ns": 10044.0,
+      "min_ns": 9039,
+      "n": 100,
+      "operation": "legal_validation",
+      "p95_nearest_rank_ns": 10805,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 2412.828707726324,
+      "workload_id": "B-add-000"
+    },
+    {
+      "family": "C",
+      "level": 0,
+      "max_ns": 3049932,
+      "mean_ns": 1400996.05,
+      "median_ns": 1368458.5,
+      "min_ns": 1208543,
+      "n": 100,
+      "operation": "canonical_serialization",
+      "p95_nearest_rank_ns": 1542477,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 189224.75903188315,
+      "workload_id": "C-add-000"
+    },
+    {
+      "family": "A",
+      "level": 50,
+      "max_ns": 925364,
+      "mean_ns": 749400.96,
+      "median_ns": 743699.5,
+      "min_ns": 681219,
+      "n": 100,
+      "operation": "solidity_source_generation",
+      "p95_nearest_rank_ns": 820148,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 43118.5762109909,
+      "workload_id": "A-add-050-seed-20261201"
+    },
+    {
+      "family": "C",
+      "level": 50,
+      "max_ns": 1228652,
+      "mean_ns": 918257.02,
+      "median_ns": 901485.0,
+      "min_ns": 832121,
+      "n": 100,
+      "operation": "solidity_source_generation",
+      "p95_nearest_rank_ns": 1075456,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 73465.19057404264,
+      "workload_id": "C-add-050"
+    },
+    {
+      "family": "C",
+      "level": 100,
+      "max_ns": 3778755,
+      "mean_ns": 2362386.27,
+      "median_ns": 2107535.5,
+      "min_ns": 1525794,
+      "n": 100,
+      "operation": "canonical_serialization",
+      "p95_nearest_rank_ns": 3586938,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 765136.5500871658,
+      "workload_id": "C-add-100"
+    },
+    {
+      "family": "C",
+      "level": 25,
+      "max_ns": 515997,
+      "mean_ns": 403035.13,
+      "median_ns": 391099.5,
+      "min_ns": 372665,
+      "n": 100,
+      "operation": "solidity_source_generation",
+      "p95_nearest_rank_ns": 474085,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 31858.617188838398,
+      "workload_id": "C-add-025"
+    },
+    {
+      "family": "B",
+      "level": 100,
+      "max_ns": 3246681,
+      "mean_ns": 1918452.1,
+      "median_ns": 1858275.0,
+      "min_ns": 1755836,
+      "n": 100,
+      "operation": "canonical_serialization",
+      "p95_nearest_rank_ns": 2196627,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 195754.74752943576,
+      "workload_id": "B-add-100"
+    },
+    {
+      "family": "A",
+      "level": 100,
+      "max_ns": 17286,
+      "mean_ns": 7977.86,
+      "median_ns": 7669.0,
+      "min_ns": 7361,
+      "n": 100,
+      "operation": "legal_validation",
+      "p95_nearest_rank_ns": 8486,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 1379.1939310314337,
+      "workload_id": "A-add-100-seed-20261201"
+    },
+    {
+      "family": "B",
+      "level": 50,
+      "max_ns": 40126,
+      "mean_ns": 18870.54,
+      "median_ns": 18335.0,
+      "min_ns": 7598,
+      "n": 100,
+      "operation": "legal_validation",
+      "p95_nearest_rank_ns": 26537,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 5278.024116479709,
+      "workload_id": "B-add-050"
+    },
+    {
+      "family": "B",
+      "level": 10,
+      "max_ns": 510291,
+      "mean_ns": 311998.84,
+      "median_ns": 298637.5,
+      "min_ns": 294508,
+      "n": 100,
+      "operation": "solidity_source_generation",
+      "p95_nearest_rank_ns": 370416,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 34687.88274291561,
+      "workload_id": "B-add-010"
+    },
+    {
+      "family": "A",
+      "level": 50,
+      "max_ns": 2141274,
+      "mean_ns": 1173134.74,
+      "median_ns": 1146392.5,
+      "min_ns": 1089176,
+      "n": 100,
+      "operation": "canonical_serialization",
+      "p95_nearest_rank_ns": 1262113,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 114017.72988404705,
+      "workload_id": "A-add-050-seed-20261201"
+    },
+    {
+      "family": "A",
+      "level": 50,
+      "max_ns": 15247,
+      "mean_ns": 6825.94,
+      "median_ns": 6629.5,
+      "min_ns": 6356,
+      "n": 100,
+      "operation": "legal_validation",
+      "p95_nearest_rank_ns": 7332,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 967.0464961192744,
+      "workload_id": "A-add-050-seed-20261201"
+    },
+    {
+      "family": "A",
+      "level": 100,
+      "max_ns": 57428,
+      "mean_ns": 23448.29,
+      "median_ns": 22325.5,
+      "min_ns": 21835,
+      "n": 100,
+      "operation": "structural_validation",
+      "p95_nearest_rank_ns": 24233,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 5594.447594244447,
+      "workload_id": "A-add-100-seed-20261201"
+    },
+    {
+      "family": "B",
+      "level": 0,
+      "max_ns": 338736,
+      "mean_ns": 272959.25,
+      "median_ns": 266695.5,
+      "min_ns": 264706,
+      "n": 100,
+      "operation": "solidity_source_generation",
+      "p95_nearest_rank_ns": 293107,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 12195.831242869239,
+      "workload_id": "B-add-000"
+    },
+    {
+      "family": "A",
+      "level": 10,
+      "max_ns": 887023,
+      "mean_ns": 322558.16,
+      "median_ns": 296937.5,
+      "min_ns": 293659,
+      "n": 100,
+      "operation": "solidity_source_generation",
+      "p95_nearest_rank_ns": 394253,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 93478.27215630206,
+      "workload_id": "A-add-010-seed-20261201"
+    },
+    {
+      "family": "C",
+      "level": 0,
+      "max_ns": 373654,
+      "mean_ns": 272117.91,
+      "median_ns": 266699.5,
+      "min_ns": 264839,
+      "n": 100,
+      "operation": "solidity_source_generation",
+      "p95_nearest_rank_ns": 282422,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 15665.908807649685,
+      "workload_id": "C-add-000"
+    },
+    {
+      "family": "C",
+      "level": 50,
+      "max_ns": 59008,
+      "mean_ns": 26703.7,
+      "median_ns": 26069.0,
+      "min_ns": 24814,
+      "n": 100,
+      "operation": "structural_validation",
+      "p95_nearest_rank_ns": 27677,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 3812.4728487193483,
+      "workload_id": "C-add-050"
+    },
+    {
+      "family": "A",
+      "level": 0,
+      "max_ns": 42145,
+      "mean_ns": 17481.6,
+      "median_ns": 16900.5,
+      "min_ns": 16574,
+      "n": 100,
+      "operation": "structural_validation",
+      "p95_nearest_rank_ns": 17943,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 3202.3926597896684,
+      "workload_id": "A-add-000-seed-20261201"
+    },
+    {
+      "family": "B",
+      "level": 100,
+      "max_ns": 1782253,
+      "mean_ns": 745251.89,
+      "median_ns": 623728.0,
+      "min_ns": 610277,
+      "n": 100,
+      "operation": "solidity_source_generation",
+      "p95_nearest_rank_ns": 1326549,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 265763.2716968772,
+      "workload_id": "B-add-100"
+    },
+    {
+      "family": "A",
+      "level": 0,
+      "max_ns": 35569,
+      "mean_ns": 11166.57,
+      "median_ns": 10749.0,
+      "min_ns": 8181,
+      "n": 100,
+      "operation": "legal_validation",
+      "p95_nearest_rank_ns": 11221,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 2821.0157646751027,
+      "workload_id": "A-add-000-seed-20261201"
+    },
+    {
+      "family": "B",
+      "level": 100,
+      "max_ns": 43730,
+      "mean_ns": 17870.18,
+      "median_ns": 17296.5,
+      "min_ns": 16731,
+      "n": 100,
+      "operation": "legal_validation",
+      "p95_nearest_rank_ns": 18706,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 2799.06371568145,
+      "workload_id": "B-add-100"
+    },
+    {
+      "family": "C",
+      "level": 10,
+      "max_ns": 56644,
+      "mean_ns": 28944.02,
+      "median_ns": 33091.5,
+      "min_ns": 18618,
+      "n": 100,
+      "operation": "structural_validation",
+      "p95_nearest_rank_ns": 47336,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 9283.478830240048,
+      "workload_id": "C-add-010"
+    },
+    {
+      "family": "C",
+      "level": 25,
+      "max_ns": 2713190,
+      "mean_ns": 1102610.12,
+      "median_ns": 1013783.0,
+      "min_ns": 930157,
+      "n": 100,
+      "operation": "canonical_serialization",
+      "p95_nearest_rank_ns": 1563812,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 271203.60562206706,
+      "workload_id": "C-add-025"
+    },
+    {
+      "family": "A",
+      "level": 25,
+      "max_ns": 1101566,
+      "mean_ns": 360529.59,
+      "median_ns": 337006.0,
+      "min_ns": 327209,
+      "n": 100,
+      "operation": "solidity_source_generation",
+      "p95_nearest_rank_ns": 376471,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 97006.85029815986,
+      "workload_id": "A-add-025-seed-20261201"
+    },
+    {
+      "family": "C",
+      "level": 10,
+      "max_ns": 724397,
+      "mean_ns": 384035.95,
+      "median_ns": 316432.5,
+      "min_ns": 301360,
+      "n": 100,
+      "operation": "solidity_source_generation",
+      "p95_nearest_rank_ns": 659538,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 132337.15572896306,
+      "workload_id": "C-add-010"
+    },
+    {
+      "family": "C",
+      "level": 50,
+      "max_ns": 2298659,
+      "mean_ns": 1313245.31,
+      "median_ns": 1277594.0,
+      "min_ns": 1165465,
+      "n": 100,
+      "operation": "canonical_serialization",
+      "p95_nearest_rank_ns": 1706541,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 198192.62268342698,
+      "workload_id": "C-add-050"
+    },
+    {
+      "family": "B",
+      "level": 25,
+      "max_ns": 524375,
+      "mean_ns": 362315.98,
+      "median_ns": 355535.5,
+      "min_ns": 351168,
+      "n": 100,
+      "operation": "solidity_source_generation",
+      "p95_nearest_rank_ns": 415867,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 23071.46760249398,
+      "workload_id": "B-add-025"
+    },
+    {
+      "family": "A",
+      "level": 10,
+      "max_ns": 1652731,
+      "mean_ns": 908800.96,
+      "median_ns": 860073.0,
+      "min_ns": 819796,
+      "n": 100,
+      "operation": "canonical_serialization",
+      "p95_nearest_rank_ns": 1087235,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 115893.72817247512,
+      "workload_id": "A-add-010-seed-20261201"
+    },
+    {
+      "family": "A",
+      "level": 0,
+      "max_ns": 1354878,
+      "mean_ns": 315011.36,
+      "median_ns": 269329.5,
+      "min_ns": 256102,
+      "n": 100,
+      "operation": "solidity_source_generation",
+      "p95_nearest_rank_ns": 465915,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 139171.55966970907,
+      "workload_id": "A-add-000-seed-20261201"
+    },
+    {
+      "family": "A",
+      "level": 100,
+      "max_ns": 1618552,
+      "mean_ns": 627200.87,
+      "median_ns": 579751.5,
+      "min_ns": 561739,
+      "n": 100,
+      "operation": "solidity_source_generation",
+      "p95_nearest_rank_ns": 874429,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 150084.75426882113,
+      "workload_id": "A-add-100-seed-20261201"
+    },
+    {
+      "family": "C",
+      "level": 10,
+      "max_ns": 16764,
+      "mean_ns": 6283.65,
+      "median_ns": 5862.0,
+      "min_ns": 5645,
+      "n": 100,
+      "operation": "legal_validation",
+      "p95_nearest_rank_ns": 6774,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 1785.0674059932285,
+      "workload_id": "C-add-010"
+    },
+    {
+      "family": "B",
+      "level": 10,
+      "max_ns": 7118873,
+      "mean_ns": 1084465.94,
+      "median_ns": 904604.5,
+      "min_ns": 833912,
+      "n": 100,
+      "operation": "canonical_serialization",
+      "p95_nearest_rank_ns": 1680501,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 671594.6289416323,
+      "workload_id": "B-add-010"
+    },
+    {
+      "family": "A",
+      "level": 25,
+      "max_ns": 8662,
+      "mean_ns": 5623.56,
+      "median_ns": 5552.5,
+      "min_ns": 5326,
+      "n": 100,
+      "operation": "legal_validation",
+      "p95_nearest_rank_ns": 5955,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 376.3671729692813,
+      "workload_id": "A-add-025-seed-20261201"
+    },
+    {
+      "family": "C",
+      "level": 50,
+      "max_ns": 14720,
+      "mean_ns": 7012.79,
+      "median_ns": 6774.5,
+      "min_ns": 6483,
+      "n": 100,
+      "operation": "legal_validation",
+      "p95_nearest_rank_ns": 7510,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 1080.7373866434384,
+      "workload_id": "C-add-050"
+    },
+    {
+      "family": "A",
+      "level": 25,
+      "max_ns": 2573010,
+      "mean_ns": 1060154.62,
+      "median_ns": 981339.0,
+      "min_ns": 928093,
+      "n": 100,
+      "operation": "canonical_serialization",
+      "p95_nearest_rank_ns": 1355701,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 220989.74985529683,
+      "workload_id": "A-add-025-seed-20261201"
+    },
+    {
+      "family": "C",
+      "level": 100,
+      "max_ns": 53995,
+      "mean_ns": 33848.64,
+      "median_ns": 33336.0,
+      "min_ns": 32208,
+      "n": 100,
+      "operation": "structural_validation",
+      "p95_nearest_rank_ns": 34818,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 2739.2573480025308,
+      "workload_id": "C-add-100"
+    },
+    {
+      "family": "B",
+      "level": 50,
+      "max_ns": 752616,
+      "mean_ns": 466613.78,
+      "median_ns": 453355.5,
+      "min_ns": 442563,
+      "n": 100,
+      "operation": "solidity_source_generation",
+      "p95_nearest_rank_ns": 556359,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 46760.52440961524,
+      "workload_id": "B-add-050"
+    },
+    {
+      "family": "A",
+      "level": 100,
+      "max_ns": 3788724,
+      "mean_ns": 1570285.25,
+      "median_ns": 1462325.0,
+      "min_ns": 1432195,
+      "n": 100,
+      "operation": "canonical_serialization",
+      "p95_nearest_rank_ns": 2138229,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 333812.1566116862,
+      "workload_id": "A-add-100-seed-20261201"
+    },
+    {
+      "family": "B",
+      "level": 50,
+      "max_ns": 3920092,
+      "mean_ns": 1385892.15,
+      "median_ns": 1321038.0,
+      "min_ns": 1207436,
+      "n": 100,
+      "operation": "canonical_serialization",
+      "p95_nearest_rank_ns": 1492691,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 328343.033999301,
+      "workload_id": "B-add-050"
+    },
+    {
+      "family": "B",
+      "level": 25,
+      "max_ns": 48078,
+      "mean_ns": 25928.19,
+      "median_ns": 25488.5,
+      "min_ns": 24389,
+      "n": 100,
+      "operation": "structural_validation",
+      "p95_nearest_rank_ns": 28023,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 2677.1607479951704,
+      "workload_id": "B-add-025"
+    },
+    {
+      "family": "C",
+      "level": 0,
+      "max_ns": 13864,
+      "mean_ns": 5651.52,
+      "median_ns": 5508.5,
+      "min_ns": 5317,
+      "n": 100,
+      "operation": "legal_validation",
+      "p95_nearest_rank_ns": 5834,
+      "status": "COMPLETED",
+      "stdev_sample_ns": 885.7236780957106,
+      "workload_id": "C-add-000"
+    }
+  ],
+  "completed_combinations": 60,
+  "elapsed_process_ns": 3581339377,
+  "ended_utc": "2026-12-01T15:43:22.192120+00:00",
+  "execution_order": [
+    {
+      "operation": "structural_validation",
+      "position": 1,
+      "workload_id": "C-add-000"
+    },
+    {
+      "operation": "structural_validation",
+      "position": 2,
+      "workload_id": "B-add-010"
+    },
+    {
+      "operation": "solidity_source_generation",
+      "position": 3,
+      "workload_id": "C-add-100"
+    },
+    {
+      "operation": "structural_validation",
+      "position": 4,
+      "workload_id": "B-add-100"
+    },
+    {
+      "operation": "structural_validation",
+      "position": 5,
+      "workload_id": "A-add-025-seed-20261201"
+    },
+    {
+      "operation": "structural_validation",
+      "position": 6,
+      "workload_id": "C-add-025"
+    },
+    {
+      "operation": "canonical_serialization",
+      "position": 7,
+      "workload_id": "B-add-025"
+    },
+    {
+      "operation": "legal_validation",
+      "position": 8,
+      "workload_id": "B-add-025"
+    },
+    {
+      "operation": "legal_validation",
+      "position": 9,
+      "workload_id": "B-add-010"
+    },
+    {
+      "operation": "structural_validation",
+      "position": 10,
+      "workload_id": "B-add-000"
+    },
+    {
+      "operation": "structural_validation",
+      "position": 11,
+      "workload_id": "A-add-050-seed-20261201"
+    },
+    {
+      "operation": "legal_validation",
+      "position": 12,
+      "workload_id": "C-add-100"
+    },
+    {
+      "operation": "legal_validation",
+      "position": 13,
+      "workload_id": "A-add-010-seed-20261201"
+    },
+    {
+      "operation": "canonical_serialization",
+      "position": 14,
+      "workload_id": "B-add-000"
+    },
+    {
+      "operation": "legal_validation",
+      "position": 15,
+      "workload_id": "C-add-025"
+    },
+    {
+      "operation": "structural_validation",
+      "position": 16,
+      "workload_id": "A-add-010-seed-20261201"
+    },
+    {
+      "operation": "structural_validation",
+      "position": 17,
+      "workload_id": "B-add-050"
+    },
+    {
+      "operation": "canonical_serialization",
+      "position": 18,
+      "workload_id": "A-add-000-seed-20261201"
+    },
+    {
+      "operation": "canonical_serialization",
+      "position": 19,
+      "workload_id": "C-add-010"
+    },
+    {
+      "operation": "legal_validation",
+      "position": 20,
+      "workload_id": "B-add-000"
+    },
+    {
+      "operation": "canonical_serialization",
+      "position": 21,
+      "workload_id": "C-add-000"
+    },
+    {
+      "operation": "solidity_source_generation",
+      "position": 22,
+      "workload_id": "A-add-050-seed-20261201"
+    },
+    {
+      "operation": "solidity_source_generation",
+      "position": 23,
+      "workload_id": "C-add-050"
+    },
+    {
+      "operation": "canonical_serialization",
+      "position": 24,
+      "workload_id": "C-add-100"
+    },
+    {
+      "operation": "solidity_source_generation",
+      "position": 25,
+      "workload_id": "C-add-025"
+    },
+    {
+      "operation": "canonical_serialization",
+      "position": 26,
+      "workload_id": "B-add-100"
+    },
+    {
+      "operation": "legal_validation",
+      "position": 27,
+      "workload_id": "A-add-100-seed-20261201"
+    },
+    {
+      "operation": "legal_validation",
+      "position": 28,
+      "workload_id": "B-add-050"
+    },
+    {
+      "operation": "solidity_source_generation",
+      "position": 29,
+      "workload_id": "B-add-010"
+    },
+    {
+      "operation": "canonical_serialization",
+      "position": 30,
+      "workload_id": "A-add-050-seed-20261201"
+    },
+    {
+      "operation": "legal_validation",
+      "position": 31,
+      "workload_id": "A-add-050-seed-20261201"
+    },
+    {
+      "operation": "structural_validation",
+      "position": 32,
+      "workload_id": "A-add-100-seed-20261201"
+    },
+    {
+      "operation": "solidity_source_generation",
+      "position": 33,
+      "workload_id": "B-add-000"
+    },
+    {
+      "operation": "solidity_source_generation",
+      "position": 34,
+      "workload_id": "A-add-010-seed-20261201"
+    },
+    {
+      "operation": "solidity_source_generation",
+      "position": 35,
+      "workload_id": "C-add-000"
+    },
+    {
+      "operation": "structural_validation",
+      "position": 36,
+      "workload_id": "C-add-050"
+    },
+    {
+      "operation": "structural_validation",
+      "position": 37,
+      "workload_id": "A-add-000-seed-20261201"
+    },
+    {
+      "operation": "solidity_source_generation",
+      "position": 38,
+      "workload_id": "B-add-100"
+    },
+    {
+      "operation": "legal_validation",
+      "position": 39,
+      "workload_id": "A-add-000-seed-20261201"
+    },
+    {
+      "operation": "legal_validation",
+      "position": 40,
+      "workload_id": "B-add-100"
+    },
+    {
+      "operation": "structural_validation",
+      "position": 41,
+      "workload_id": "C-add-010"
+    },
+    {
+      "operation": "canonical_serialization",
+      "position": 42,
+      "workload_id": "C-add-025"
+    },
+    {
+      "operation": "solidity_source_generation",
+      "position": 43,
+      "workload_id": "A-add-025-seed-20261201"
+    },
+    {
+      "operation": "solidity_source_generation",
+      "position": 44,
+      "workload_id": "C-add-010"
+    },
+    {
+      "operation": "canonical_serialization",
+      "position": 45,
+      "workload_id": "C-add-050"
+    },
+    {
+      "operation": "solidity_source_generation",
+      "position": 46,
+      "workload_id": "B-add-025"
+    },
+    {
+      "operation": "canonical_serialization",
+      "position": 47,
+      "workload_id": "A-add-010-seed-20261201"
+    },
+    {
+      "operation": "solidity_source_generation",
+      "position": 48,
+      "workload_id": "A-add-000-seed-20261201"
+    },
+    {
+      "operation": "solidity_source_generation",
+      "position": 49,
+      "workload_id": "A-add-100-seed-20261201"
+    },
+    {
+      "operation": "legal_validation",
+      "position": 50,
+      "workload_id": "C-add-010"
+    },
+    {
+      "operation": "canonical_serialization",
+      "position": 51,
+      "workload_id": "B-add-010"
+    },
+    {
+      "operation": "legal_validation",
+      "position": 52,
+      "workload_id": "A-add-025-seed-20261201"
+    },
+    {
+      "operation": "legal_validation",
+      "position": 53,
+      "workload_id": "C-add-050"
+    },
+    {
+      "operation": "canonical_serialization",
+      "position": 54,
+      "workload_id": "A-add-025-seed-20261201"
+    },
+    {
+      "operation": "structural_validation",
+      "position": 55,
+      "workload_id": "C-add-100"
+    },
+    {
+      "operation": "solidity_source_generation",
+      "position": 56,
+      "workload_id": "B-add-050"
+    },
+    {
+      "operation": "canonical_serialization",
+      "position": 57,
+      "workload_id": "A-add-100-seed-20261201"
+    },
+    {
+      "operation": "canonical_serialization",
+      "position": 58,
+      "workload_id": "B-add-050"
+    },
+    {
+      "operation": "structural_validation",
+      "position": 59,
+      "workload_id": "B-add-025"
+    },
+    {
+      "operation": "legal_validation",
+      "position": 60,
+      "workload_id": "C-add-000"
+    }
+  ],
+  "execution_order_seed": 1509113356,
+  "expected_measured_observations": 6000,
+  "failed_combinations": 0,
+  "failure_count": 0,
+  "independent_run_note": "This invocation is one process/run. Independent-run variation and confidence intervals require aggregation across distinct run directories; do not treat iterations within this run as independent experimental sessions.",
+  "measured_iterations_per_combination": 100,
+  "operation_count": 4,
+  "percentile_convention": "Nearest rank: sorted_values[ceil(p*n)-1]; p95 uses p=0.95.",
+  "protocol": "TOSEM-RQ2-V2",
+  "protocol_conformant_iteration_counts": true,
+  "run_id": "tosem-v2-20261201-r08",
+  "skipped_preflight_combinations": 0,
+  "started_utc": "2026-12-01T15:43:18.610787+00:00",
+  "warmups_per_combination": 10,
+  "within_run_standard_deviation": "Sample standard deviation (n-1 denominator).",
+  "workload_count": 15,
+  "workload_seed": 20261201
+}

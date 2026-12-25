@@ -1,0 +1,111 @@
+{
+  "additional_semantic_elements": 10,
+  "baseline_fingerprint": "10be5c5f1b702538bc6ef36417c323f833691f0d19c37321c2e8ea9c4857aaa9",
+  "baseline_reference_count": 115,
+  "baseline_semantic_elements": 88,
+  "canonical_json_bytes": 11951,
+  "canonical_sha256": "b4c689832d506f7194aeebd0c2043f93bd069556734acd8aa7a0480a45868ecc",
+  "component_additions": {
+    "actions": 2,
+    "evidence": 2,
+    "guards": 2,
+    "obligations": 0,
+    "parties": 0,
+    "permissions": 0,
+    "roles": 0,
+    "states": 2,
+    "transitions": 2
+  },
+  "component_counts": {
+    "actions": 15,
+    "evidence": 9,
+    "guards": 9,
+    "obligations": 8,
+    "parties": 7,
+    "permissions": 13,
+    "roles": 7,
+    "states": 15,
+    "transitions": 15
+  },
+  "family": "C",
+  "generated_identifier_inventory": {
+    "ACTION": [
+      "ACTION_CANCEL",
+      "ACTION_CERTIFY",
+      "ACTION_CHALLENGE",
+      "ACTION_DISPUTE",
+      "ACTION_ISSUE",
+      "ACTION_LIST",
+      "ACTION_MEASURE",
+      "ACTION_REGISTER",
+      "ACTION_REJECT",
+      "ACTION_RETIRE",
+      "ACTION_SUSPEND",
+      "ACTION_TRANSFER",
+      "ACTION_V2_C_ACTION_0001",
+      "ACTION_V2_C_ACTION_0002",
+      "ACTION_VERIFY"
+    ],
+    "ROLE": [
+      "ROLE_AUDITOR",
+      "ROLE_BROKER",
+      "ROLE_BUYER",
+      "ROLE_DEVELOPER",
+      "ROLE_REGISTRY",
+      "ROLE_REGULATOR",
+      "ROLE_VERIFIER"
+    ],
+    "STATE": [
+      "STATE_CANCELLED",
+      "STATE_CERTIFIED",
+      "STATE_CHALLENGED",
+      "STATE_DISPUTED",
+      "STATE_ISSUED",
+      "STATE_LISTED",
+      "STATE_MEASURED",
+      "STATE_REGISTERED",
+      "STATE_REJECTED",
+      "STATE_RETIRED",
+      "STATE_SUSPENDED",
+      "STATE_TRANSFERRED",
+      "STATE_V2_C_STATE_0001",
+      "STATE_V2_C_STATE_0002",
+      "STATE_VERIFIED"
+    ]
+  },
+  "integrity_issues": [],
+  "level": 10,
+  "protocol": "TOSEM-RQ2-V2",
+  "reference_count": 127,
+  "seed": null,
+  "semantic_elements": 98,
+  "solidity_state_name_support": {
+    "complete": true,
+    "mapped_states": 15,
+    "mapping_order": [
+      "V2_C_STATE_0001",
+      "V2_C_STATE_0002",
+      "cancelled",
+      "certified",
+      "challenged",
+      "disputed",
+      "issued",
+      "listed",
+      "measured",
+      "registered",
+      "rejected",
+      "retired",
+      "suspended",
+      "transferred",
+      "verified"
+    ],
+    "missing_state_ids": [],
+    "total_states": 15
+  },
+  "structural_validation": {
+    "error_count": 0,
+    "valid": true,
+    "warning_count": 0
+  },
+  "workload_id": "C-add-010"
+}

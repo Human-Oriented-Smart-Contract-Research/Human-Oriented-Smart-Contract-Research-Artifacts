@@ -1,0 +1,306 @@
+{
+  "created_utc": "2026-12-01T13:51:38.823934+00:00",
+  "run_id": "tosem-v2-20261201-r01",
+  "workloads": [
+    {
+      "canonical_serialization_deterministic": true,
+      "checks": {
+        "canonical_serialization_deterministic": true,
+        "legal_rule_precondition": true,
+        "solidity_state_name_source_coverage": true,
+        "structural_validation": true,
+        "workload_integrity": true
+      },
+      "family": "A",
+      "integrity_issues": [],
+      "legal_issues": [],
+      "legal_valid": true,
+      "level": 0,
+      "passed": true,
+      "seed": 20261201,
+      "structural_issues": [],
+      "structural_valid": true,
+      "workload_id": "A-add-000-seed-20261201"
+    },
+    {
+      "canonical_serialization_deterministic": true,
+      "checks": {
+        "canonical_serialization_deterministic": true,
+        "legal_rule_precondition": true,
+        "solidity_state_name_source_coverage": true,
+        "structural_validation": true,
+        "workload_integrity": true
+      },
+      "family": "A",
+      "integrity_issues": [],
+      "legal_issues": [],
+      "legal_valid": true,
+      "level": 10,
+      "passed": true,
+      "seed": 20261201,
+      "structural_issues": [],
+      "structural_valid": true,
+      "workload_id": "A-add-010-seed-20261201"
+    },
+    {
+      "canonical_serialization_deterministic": true,
+      "checks": {
+        "canonical_serialization_deterministic": true,
+        "legal_rule_precondition": true,
+        "solidity_state_name_source_coverage": true,
+        "structural_validation": true,
+        "workload_integrity": true
+      },
+      "family": "A",
+      "integrity_issues": [],
+      "legal_issues": [],
+      "legal_valid": true,
+      "level": 25,
+      "passed": true,
+      "seed": 20261201,
+      "structural_issues": [],
+      "structural_valid": true,
+      "workload_id": "A-add-025-seed-20261201"
+    },
+    {
+      "canonical_serialization_deterministic": true,
+      "checks": {
+        "canonical_serialization_deterministic": true,
+        "legal_rule_precondition": true,
+        "solidity_state_name_source_coverage": true,
+        "structural_validation": true,
+        "workload_integrity": true
+      },
+      "family": "A",
+      "integrity_issues": [],
+      "legal_issues": [],
+      "legal_valid": true,
+      "level": 50,
+      "passed": true,
+      "seed": 20261201,
+      "structural_issues": [],
+      "structural_valid": true,
+      "workload_id": "A-add-050-seed-20261201"
+    },
+    {
+      "canonical_serialization_deterministic": true,
+      "checks": {
+        "canonical_serialization_deterministic": true,
+        "legal_rule_precondition": true,
+        "solidity_state_name_source_coverage": true,
+        "structural_validation": true,
+        "workload_integrity": true
+      },
+      "family": "A",
+      "integrity_issues": [],
+      "legal_issues": [],
+      "legal_valid": true,
+      "level": 100,
+      "passed": true,
+      "seed": 20261201,
+      "structural_issues": [],
+      "structural_valid": true,
+      "workload_id": "A-add-100-seed-20261201"
+    },
+    {
+      "canonical_serialization_deterministic": true,
+      "checks": {
+        "canonical_serialization_deterministic": true,
+        "legal_rule_precondition": true,
+        "solidity_state_name_source_coverage": true,
+        "structural_validation": true,
+        "workload_integrity": true
+      },
+      "family": "B",
+      "integrity_issues": [],
+      "legal_issues": [],
+      "legal_valid": true,
+      "level": 0,
+      "passed": true,
+      "seed": null,
+      "structural_issues": [],
+      "structural_valid": true,
+      "workload_id": "B-add-000"
+    },
+    {
+      "canonical_serialization_deterministic": true,
+      "checks": {
+        "canonical_serialization_deterministic": true,
+        "legal_rule_precondition": true,
+        "solidity_state_name_source_coverage": true,
+        "structural_validation": true,
+        "workload_integrity": true
+      },
+      "family": "B",
+      "integrity_issues": [],
+      "legal_issues": [],
+      "legal_valid": true,
+      "level": 10,
+      "passed": true,
+      "seed": null,
+      "structural_issues": [],
+      "structural_valid": true,
+      "workload_id": "B-add-010"
+    },
+    {
+      "canonical_serialization_deterministic": true,
+      "checks": {
+        "canonical_serialization_deterministic": true,
+        "legal_rule_precondition": true,
+        "solidity_state_name_source_coverage": true,
+        "structural_validation": true,
+        "workload_integrity": true
+      },
+      "family": "B",
+      "integrity_issues": [],
+      "legal_issues": [],
+      "legal_valid": true,
+      "level": 25,
+      "passed": true,
+      "seed": null,
+      "structural_issues": [],
+      "structural_valid": true,
+      "workload_id": "B-add-025"
+    },
+    {
+      "canonical_serialization_deterministic": true,
+      "checks": {
+        "canonical_serialization_deterministic": true,
+        "legal_rule_precondition": true,
+        "solidity_state_name_source_coverage": true,
+        "structural_validation": true,
+        "workload_integrity": true
+      },
+      "family": "B",
+      "integrity_issues": [],
+      "legal_issues": [],
+      "legal_valid": true,
+      "level": 50,
+      "passed": true,
+      "seed": null,
+      "structural_issues": [],
+      "structural_valid": true,
+      "workload_id": "B-add-050"
+    },
+    {
+      "canonical_serialization_deterministic": true,
+      "checks": {
+        "canonical_serialization_deterministic": true,
+        "legal_rule_precondition": true,
+        "solidity_state_name_source_coverage": true,
+        "structural_validation": true,
+        "workload_integrity": true
+      },
+      "family": "B",
+      "integrity_issues": [],
+      "legal_issues": [],
+      "legal_valid": true,
+      "level": 100,
+      "passed": true,
+      "seed": null,
+      "structural_issues": [],
+      "structural_valid": true,
+      "workload_id": "B-add-100"
+    },
+    {
+      "canonical_serialization_deterministic": true,
+      "checks": {
+        "canonical_serialization_deterministic": true,
+        "legal_rule_precondition": true,
+        "solidity_state_name_source_coverage": true,
+        "structural_validation": true,
+        "workload_integrity": true
+      },
+      "family": "C",
+      "integrity_issues": [],
+      "legal_issues": [],
+      "legal_valid": true,
+      "level": 0,
+      "passed": true,
+      "seed": null,
+      "structural_issues": [],
+      "structural_valid": true,
+      "workload_id": "C-add-000"
+    },
+    {
+      "canonical_serialization_deterministic": true,
+      "checks": {
+        "canonical_serialization_deterministic": true,
+        "legal_rule_precondition": true,
+        "solidity_state_name_source_coverage": true,
+        "structural_validation": true,
+        "workload_integrity": true
+      },
+      "family": "C",
+      "integrity_issues": [],
+      "legal_issues": [],
+      "legal_valid": true,
+      "level": 10,
+      "passed": true,
+      "seed": null,
+      "structural_issues": [],
+      "structural_valid": true,
+      "workload_id": "C-add-010"
+    },
+    {
+      "canonical_serialization_deterministic": true,
+      "checks": {
+        "canonical_serialization_deterministic": true,
+        "legal_rule_precondition": true,
+        "solidity_state_name_source_coverage": true,
+        "structural_validation": true,
+        "workload_integrity": true
+      },
+      "family": "C",
+      "integrity_issues": [],
+      "legal_issues": [],
+      "legal_valid": true,
+      "level": 25,
+      "passed": true,
+      "seed": null,
+      "structural_issues": [],
+      "structural_valid": true,
+      "workload_id": "C-add-025"
+    },
+    {
+      "canonical_serialization_deterministic": true,
+      "checks": {
+        "canonical_serialization_deterministic": true,
+        "legal_rule_precondition": true,
+        "solidity_state_name_source_coverage": true,
+        "structural_validation": true,
+        "workload_integrity": true
+      },
+      "family": "C",
+      "integrity_issues": [],
+      "legal_issues": [],
+      "legal_valid": true,
+      "level": 50,
+      "passed": true,
+      "seed": null,
+      "structural_issues": [],
+      "structural_valid": true,
+      "workload_id": "C-add-050"
+    },
+    {
+      "canonical_serialization_deterministic": true,
+      "checks": {
+        "canonical_serialization_deterministic": true,
+        "legal_rule_precondition": true,
+        "solidity_state_name_source_coverage": true,
+        "structural_validation": true,
+        "workload_integrity": true
+      },
+      "family": "C",
+      "integrity_issues": [],
+      "legal_issues": [],
+      "legal_valid": true,
+      "level": 100,
+      "passed": true,
+      "seed": null,
+      "structural_issues": [],
+      "structural_valid": true,
+      "workload_id": "C-add-100"
+    }
+  ]
+}

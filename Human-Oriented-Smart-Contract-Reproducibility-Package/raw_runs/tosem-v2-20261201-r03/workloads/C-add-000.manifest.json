@@ -1,0 +1,105 @@
+{
+  "additional_semantic_elements": 0,
+  "baseline_fingerprint": "10be5c5f1b702538bc6ef36417c323f833691f0d19c37321c2e8ea9c4857aaa9",
+  "baseline_reference_count": 115,
+  "baseline_semantic_elements": 88,
+  "canonical_json_bytes": 10373,
+  "canonical_sha256": "10be5c5f1b702538bc6ef36417c323f833691f0d19c37321c2e8ea9c4857aaa9",
+  "component_additions": {
+    "actions": 0,
+    "evidence": 0,
+    "guards": 0,
+    "obligations": 0,
+    "parties": 0,
+    "permissions": 0,
+    "roles": 0,
+    "states": 0,
+    "transitions": 0
+  },
+  "component_counts": {
+    "actions": 13,
+    "evidence": 7,
+    "guards": 7,
+    "obligations": 8,
+    "parties": 7,
+    "permissions": 13,
+    "roles": 7,
+    "states": 13,
+    "transitions": 13
+  },
+  "family": "C",
+  "generated_identifier_inventory": {
+    "ACTION": [
+      "ACTION_CANCEL",
+      "ACTION_CERTIFY",
+      "ACTION_CHALLENGE",
+      "ACTION_DISPUTE",
+      "ACTION_ISSUE",
+      "ACTION_LIST",
+      "ACTION_MEASURE",
+      "ACTION_REGISTER",
+      "ACTION_REJECT",
+      "ACTION_RETIRE",
+      "ACTION_SUSPEND",
+      "ACTION_TRANSFER",
+      "ACTION_VERIFY"
+    ],
+    "ROLE": [
+      "ROLE_AUDITOR",
+      "ROLE_BROKER",
+      "ROLE_BUYER",
+      "ROLE_DEVELOPER",
+      "ROLE_REGISTRY",
+      "ROLE_REGULATOR",
+      "ROLE_VERIFIER"
+    ],
+    "STATE": [
+      "STATE_CANCELLED",
+      "STATE_CERTIFIED",
+      "STATE_CHALLENGED",
+      "STATE_DISPUTED",
+      "STATE_ISSUED",
+      "STATE_LISTED",
+      "STATE_MEASURED",
+      "STATE_REGISTERED",
+      "STATE_REJECTED",
+      "STATE_RETIRED",
+      "STATE_SUSPENDED",
+      "STATE_TRANSFERRED",
+      "STATE_VERIFIED"
+    ]
+  },
+  "integrity_issues": [],
+  "level": 0,
+  "protocol": "TOSEM-RQ2-V2",
+  "reference_count": 115,
+  "seed": null,
+  "semantic_elements": 88,
+  "solidity_state_name_support": {
+    "complete": true,
+    "mapped_states": 13,
+    "mapping_order": [
+      "cancelled",
+      "certified",
+      "challenged",
+      "disputed",
+      "issued",
+      "listed",
+      "measured",
+      "registered",
+      "rejected",
+      "retired",
+      "suspended",
+      "transferred",
+      "verified"
+    ],
+    "missing_state_ids": [],
+    "total_states": 13
+  },
+  "structural_validation": {
+    "error_count": 0,
+    "valid": true,
+    "warning_count": 0
+  },
+  "workload_id": "C-add-000"
+}

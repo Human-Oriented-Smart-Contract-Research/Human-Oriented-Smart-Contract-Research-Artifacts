@@ -1,0 +1,618 @@
+{
+  "actions": {
+    "V2_ACTION_0002": {
+      "id": "V2_ACTION_0002",
+      "name": "Independent Action 2"
+    },
+    "V2_ACTION_0008": {
+      "id": "V2_ACTION_0008",
+      "name": "Independent Action 8"
+    },
+    "V2_ACTION_0014": {
+      "id": "V2_ACTION_0014",
+      "name": "Independent Action 14"
+    },
+    "V2_ACTION_0020": {
+      "id": "V2_ACTION_0020",
+      "name": "Independent Action 20"
+    },
+    "cancel": {
+      "id": "cancel",
+      "name": "Cancel"
+    },
+    "certify": {
+      "id": "certify",
+      "name": "Certify"
+    },
+    "challenge": {
+      "id": "challenge",
+      "name": "Challenge"
+    },
+    "dispute": {
+      "id": "dispute",
+      "name": "Dispute"
+    },
+    "issue": {
+      "id": "issue",
+      "name": "Issue"
+    },
+    "list": {
+      "id": "list",
+      "name": "List"
+    },
+    "measure": {
+      "id": "measure",
+      "name": "Measure"
+    },
+    "register": {
+      "id": "register",
+      "name": "Register"
+    },
+    "reject": {
+      "id": "reject",
+      "name": "Reject"
+    },
+    "retire": {
+      "id": "retire",
+      "name": "Retire"
+    },
+    "suspend": {
+      "id": "suspend",
+      "name": "Suspend"
+    },
+    "transfer": {
+      "id": "transfer",
+      "name": "Transfer"
+    },
+    "verify": {
+      "id": "verify",
+      "name": "Verify"
+    }
+  },
+  "evidence": {
+    "E_CERTIFICATION": {
+      "description": "Certification evidence",
+      "id": "E_CERTIFICATION",
+      "required_for": [
+        "certify"
+      ]
+    },
+    "E_ISSUANCE": {
+      "description": "Registry issuance evidence",
+      "id": "E_ISSUANCE",
+      "required_for": [
+        "issue"
+      ]
+    },
+    "E_MEASUREMENT": {
+      "description": "Measurement evidence",
+      "id": "E_MEASUREMENT",
+      "required_for": [
+        "measure"
+      ]
+    },
+    "E_REGISTRATION": {
+      "description": "Project registration evidence",
+      "id": "E_REGISTRATION",
+      "required_for": [
+        "register"
+      ]
+    },
+    "E_RETIREMENT": {
+      "description": "Retirement evidence",
+      "id": "E_RETIREMENT",
+      "required_for": [
+        "retire"
+      ]
+    },
+    "E_TRANSFER": {
+      "description": "Transfer evidence",
+      "id": "E_TRANSFER",
+      "required_for": [
+        "transfer"
+      ]
+    },
+    "E_VERIFICATION": {
+      "description": "Independent verification evidence",
+      "id": "E_VERIFICATION",
+      "required_for": [
+        "verify"
+      ]
+    },
+    "V2_EVIDENCE_0004": {
+      "description": "Independent evidence 4",
+      "id": "V2_EVIDENCE_0004",
+      "required_for": []
+    },
+    "V2_EVIDENCE_0010": {
+      "description": "Independent evidence 10",
+      "id": "V2_EVIDENCE_0010",
+      "required_for": []
+    },
+    "V2_EVIDENCE_0016": {
+      "description": "Independent evidence 16",
+      "id": "V2_EVIDENCE_0016",
+      "required_for": []
+    },
+    "V2_EVIDENCE_0022": {
+      "description": "Independent evidence 22",
+      "id": "V2_EVIDENCE_0022",
+      "required_for": []
+    }
+  },
+  "guards": {
+    "G_CERTIFICATION_COMPLETE": {
+      "expression": "certification_complete = TRUE",
+      "id": "G_CERTIFICATION_COMPLETE"
+    },
+    "G_ISSUED": {
+      "expression": "issued = TRUE",
+      "id": "G_ISSUED"
+    },
+    "G_LISTED": {
+      "expression": "listed = TRUE",
+      "id": "G_LISTED"
+    },
+    "G_MEASUREMENT_COMPLETE": {
+      "expression": "measurement_complete = TRUE",
+      "id": "G_MEASUREMENT_COMPLETE"
+    },
+    "G_NOT_RETIRED": {
+      "expression": "retired = FALSE",
+      "id": "G_NOT_RETIRED"
+    },
+    "G_TRANSFERABLE": {
+      "expression": "transferable = TRUE",
+      "id": "G_TRANSFERABLE"
+    },
+    "G_VERIFICATION_COMPLETE": {
+      "expression": "verification_complete = TRUE",
+      "id": "G_VERIFICATION_COMPLETE"
+    },
+    "V2_GUARD_0001": {
+      "expression": "independent_condition_1 = TRUE",
+      "id": "V2_GUARD_0001"
+    },
+    "V2_GUARD_0007": {
+      "expression": "independent_condition_7 = TRUE",
+      "id": "V2_GUARD_0007"
+    },
+    "V2_GUARD_0013": {
+      "expression": "independent_condition_13 = TRUE",
+      "id": "V2_GUARD_0013"
+    },
+    "V2_GUARD_0019": {
+      "expression": "independent_condition_19 = TRUE",
+      "id": "V2_GUARD_0019"
+    },
+    "V2_GUARD_0025": {
+      "expression": "independent_condition_25 = TRUE",
+      "id": "V2_GUARD_0025"
+    }
+  },
+  "obligations": {
+    "O_CERTIFY": {
+      "action": "certify",
+      "description": "Certification body certifies a verified project.",
+      "id": "O_CERTIFY",
+      "party": "CBV"
+    },
+    "O_ISSUE": {
+      "action": "issue",
+      "description": "Registry issues certified units.",
+      "id": "O_ISSUE",
+      "party": "CR"
+    },
+    "O_LIST": {
+      "action": "list",
+      "description": "Market intermediary lists eligible units.",
+      "id": "O_LIST",
+      "party": "BR"
+    },
+    "O_MEASURE": {
+      "action": "measure",
+      "description": "Project Developer provides measurement information.",
+      "id": "O_MEASURE",
+      "party": "PD"
+    },
+    "O_REGISTER": {
+      "action": "register",
+      "description": "Project Developer registers the project.",
+      "id": "O_REGISTER",
+      "party": "PD"
+    },
+    "O_RETIRE": {
+      "action": "retire",
+      "description": "Buyer retires an eligible unit.",
+      "id": "O_RETIRE",
+      "party": "B"
+    },
+    "O_TRANSFER": {
+      "action": "transfer",
+      "description": "Buyer participates in an authorized transfer.",
+      "id": "O_TRANSFER",
+      "party": "B"
+    },
+    "O_VERIFY": {
+      "action": "verify",
+      "description": "Independent verifier performs verification.",
+      "id": "O_VERIFY",
+      "party": "CBV"
+    }
+  },
+  "parties": {
+    "A": {
+      "id": "A",
+      "name": "Auditor"
+    },
+    "B": {
+      "id": "B",
+      "name": "Buyer"
+    },
+    "BR": {
+      "id": "BR",
+      "name": "Broker / Market Intermediary"
+    },
+    "CBV": {
+      "id": "CBV",
+      "name": "Independent Certification Body / Verifier"
+    },
+    "CR": {
+      "id": "CR",
+      "name": "Certification / Registry"
+    },
+    "PD": {
+      "id": "PD",
+      "name": "Project Developer"
+    },
+    "RG": {
+      "id": "RG",
+      "name": "Regulatory Authority"
+    },
+    "V2_PARTY_0003": {
+      "id": "V2_PARTY_0003",
+      "name": "Independent Party 3"
+    },
+    "V2_PARTY_0009": {
+      "id": "V2_PARTY_0009",
+      "name": "Independent Party 9"
+    },
+    "V2_PARTY_0015": {
+      "id": "V2_PARTY_0015",
+      "name": "Independent Party 15"
+    },
+    "V2_PARTY_0021": {
+      "id": "V2_PARTY_0021",
+      "name": "Independent Party 21"
+    }
+  },
+  "permissions": [
+    {
+      "action": "list",
+      "role": "broker",
+      "states": [
+        "issued"
+      ]
+    },
+    {
+      "action": "challenge",
+      "role": "buyer",
+      "states": [
+        "verified"
+      ]
+    },
+    {
+      "action": "dispute",
+      "role": "buyer",
+      "states": [
+        "transferred"
+      ]
+    },
+    {
+      "action": "retire",
+      "role": "buyer",
+      "states": [
+        "transferred"
+      ]
+    },
+    {
+      "action": "transfer",
+      "role": "buyer",
+      "states": [
+        "listed"
+      ]
+    },
+    {
+      "action": "measure",
+      "role": "developer",
+      "states": [
+        "registered"
+      ]
+    },
+    {
+      "action": "register",
+      "role": "developer",
+      "states": [
+        "registered"
+      ]
+    },
+    {
+      "action": "cancel",
+      "role": "registry",
+      "states": [
+        "issued"
+      ]
+    },
+    {
+      "action": "issue",
+      "role": "registry",
+      "states": [
+        "certified"
+      ]
+    },
+    {
+      "action": "suspend",
+      "role": "registry",
+      "states": [
+        "issued"
+      ]
+    },
+    {
+      "action": "certify",
+      "role": "verifier",
+      "states": [
+        "verified"
+      ]
+    },
+    {
+      "action": "reject",
+      "role": "verifier",
+      "states": [
+        "measured"
+      ]
+    },
+    {
+      "action": "verify",
+      "role": "verifier",
+      "states": [
+        "measured"
+      ]
+    }
+  ],
+  "roles": {
+    "V2_ROLE_0006": {
+      "id": "V2_ROLE_0006",
+      "name": "Independent Role 6"
+    },
+    "V2_ROLE_0012": {
+      "id": "V2_ROLE_0012",
+      "name": "Independent Role 12"
+    },
+    "V2_ROLE_0018": {
+      "id": "V2_ROLE_0018",
+      "name": "Independent Role 18"
+    },
+    "V2_ROLE_0024": {
+      "id": "V2_ROLE_0024",
+      "name": "Independent Role 24"
+    },
+    "auditor": {
+      "id": "auditor",
+      "name": "Auditor"
+    },
+    "broker": {
+      "id": "broker",
+      "name": "Broker / Market Intermediary"
+    },
+    "buyer": {
+      "id": "buyer",
+      "name": "Buyer"
+    },
+    "developer": {
+      "id": "developer",
+      "name": "Project Developer"
+    },
+    "registry": {
+      "id": "registry",
+      "name": "Certification / Registry"
+    },
+    "regulator": {
+      "id": "regulator",
+      "name": "Regulatory Authority"
+    },
+    "verifier": {
+      "id": "verifier",
+      "name": "Independent Certification Body / Verifier"
+    }
+  },
+  "states": {
+    "V2_STATE_0005": {
+      "id": "V2_STATE_0005",
+      "name": "Independent State 5"
+    },
+    "V2_STATE_0011": {
+      "id": "V2_STATE_0011",
+      "name": "Independent State 11"
+    },
+    "V2_STATE_0017": {
+      "id": "V2_STATE_0017",
+      "name": "Independent State 17"
+    },
+    "V2_STATE_0023": {
+      "id": "V2_STATE_0023",
+      "name": "Independent State 23"
+    },
+    "cancelled": {
+      "id": "cancelled",
+      "name": "Cancelled"
+    },
+    "certified": {
+      "id": "certified",
+      "name": "Certified"
+    },
+    "challenged": {
+      "id": "challenged",
+      "name": "Challenged"
+    },
+    "disputed": {
+      "id": "disputed",
+      "name": "Disputed"
+    },
+    "issued": {
+      "id": "issued",
+      "name": "Issued"
+    },
+    "listed": {
+      "id": "listed",
+      "name": "Listed"
+    },
+    "measured": {
+      "id": "measured",
+      "name": "Measured"
+    },
+    "registered": {
+      "id": "registered",
+      "name": "Registered"
+    },
+    "rejected": {
+      "id": "rejected",
+      "name": "Rejected"
+    },
+    "retired": {
+      "id": "retired",
+      "name": "Retired"
+    },
+    "suspended": {
+      "id": "suspended",
+      "name": "Suspended"
+    },
+    "transferred": {
+      "id": "transferred",
+      "name": "Transferred"
+    },
+    "verified": {
+      "id": "verified",
+      "name": "Verified"
+    }
+  },
+  "transitions": {
+    "T_CANCEL": {
+      "action": "cancel",
+      "evidence": [],
+      "guard": null,
+      "id": "T_CANCEL",
+      "source": "issued",
+      "target": "cancelled"
+    },
+    "T_CERTIFY": {
+      "action": "certify",
+      "evidence": [
+        "E_CERTIFICATION"
+      ],
+      "guard": "G_VERIFICATION_COMPLETE",
+      "id": "T_CERTIFY",
+      "source": "verified",
+      "target": "certified"
+    },
+    "T_CHALLENGE": {
+      "action": "challenge",
+      "evidence": [],
+      "guard": null,
+      "id": "T_CHALLENGE",
+      "source": "verified",
+      "target": "challenged"
+    },
+    "T_DISPUTE": {
+      "action": "dispute",
+      "evidence": [],
+      "guard": null,
+      "id": "T_DISPUTE",
+      "source": "transferred",
+      "target": "disputed"
+    },
+    "T_ISSUE": {
+      "action": "issue",
+      "evidence": [
+        "E_ISSUANCE"
+      ],
+      "guard": "G_CERTIFICATION_COMPLETE",
+      "id": "T_ISSUE",
+      "source": "certified",
+      "target": "issued"
+    },
+    "T_LIST": {
+      "action": "list",
+      "evidence": [],
+      "guard": "G_ISSUED",
+      "id": "T_LIST",
+      "source": "issued",
+      "target": "listed"
+    },
+    "T_MEASURE": {
+      "action": "measure",
+      "evidence": [
+        "E_MEASUREMENT"
+      ],
+      "guard": "G_MEASUREMENT_COMPLETE",
+      "id": "T_MEASURE",
+      "source": "registered",
+      "target": "measured"
+    },
+    "T_REGISTER": {
+      "action": "register",
+      "evidence": [
+        "E_REGISTRATION"
+      ],
+      "guard": null,
+      "id": "T_REGISTER",
+      "source": "registered",
+      "target": "registered"
+    },
+    "T_REJECT": {
+      "action": "reject",
+      "evidence": [],
+      "guard": null,
+      "id": "T_REJECT",
+      "source": "measured",
+      "target": "rejected"
+    },
+    "T_RETIRE": {
+      "action": "retire",
+      "evidence": [
+        "E_RETIREMENT"
+      ],
+      "guard": "G_NOT_RETIRED",
+      "id": "T_RETIRE",
+      "source": "transferred",
+      "target": "retired"
+    },
+    "T_SUSPEND": {
+      "action": "suspend",
+      "evidence": [],
+      "guard": null,
+      "id": "T_SUSPEND",
+      "source": "issued",
+      "target": "suspended"
+    },
+    "T_TRANSFER": {
+      "action": "transfer",
+      "evidence": [
+        "E_TRANSFER"
+      ],
+      "guard": "G_TRANSFERABLE",
+      "id": "T_TRANSFER",
+      "source": "listed",
+      "target": "transferred"
+    },
+    "T_VERIFY": {
+      "action": "verify",
+      "evidence": [
+        "E_VERIFICATION"
+      ],
+      "guard": "G_MEASUREMENT_COMPLETE",
+      "id": "T_VERIFY",
+      "source": "measured",
+      "target": "verified"
+    }
+  }
+}

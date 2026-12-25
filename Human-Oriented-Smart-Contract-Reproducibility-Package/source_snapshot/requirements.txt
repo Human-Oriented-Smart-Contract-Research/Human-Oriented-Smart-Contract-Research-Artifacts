@@ -1,0 +1,2 @@
+# Experiment-specific Python dependency
+matplotlib==3.6.3

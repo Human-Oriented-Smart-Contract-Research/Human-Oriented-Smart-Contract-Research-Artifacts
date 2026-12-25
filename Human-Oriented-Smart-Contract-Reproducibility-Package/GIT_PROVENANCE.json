@@ -1,0 +1,14 @@
+{
+  "repository_root": \"<local-repository-root>\",
+  "branch": "tosem-rq2-v2-processing-scalability",
+  "HEAD_revision": "d20bdd2e683d04355cc868c70196ec315ded62f9",
+  "working_tree_status_at_packaging": [
+    "M prototype/src/legal_rules.py",
+    " M prototype/src/solidity_generator.py",
+    " M prototype/tests/test_legal_validator.py",
+    " M prototype/tests/test_solidity_generator.py",
+    "?? experiments/scalability_v2/",
+    "?? results/tosem-v2-20261201-r08/"
+  ],
+  "note": "The package contains a source snapshot, not a Git repository. The original V2 worktree and its Git metadata were not modified."
+}
