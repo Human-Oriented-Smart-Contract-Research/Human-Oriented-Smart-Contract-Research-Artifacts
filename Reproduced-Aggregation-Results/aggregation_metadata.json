@@ -13,18 +13,6 @@
     "tosem-v2-20261201-r09",
     "tosem-v2-20261201-r10"
   ],
-  "independent_process_ids": [
-    71165,
-    73102,
-    73367,
-    73644,
-    73983,
-    74199,
-    74358,
-    75236,
-    75610,
-    10087
-  ],
   "number_of_independent_runs": 10,
   "workload_count": 15,
   "operations": [
