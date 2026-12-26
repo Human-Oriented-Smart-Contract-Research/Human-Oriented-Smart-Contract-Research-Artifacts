@@ -92,6 +92,14 @@ From inside `Human-Oriented-Smart-Contract-Reproducibility-Package/`:
 sha256sum -c SHA256SUMS.txt
 ```
 
+**Reproduced aggregation results**
+
+From inside `Reproduced-Aggregation-Results/`:
+
+```bash
+sha256sum -c SHA256SUMS
+```
+
 The manuscript package also contains a component-level checksum manifest under `scalability-reproduction/`.
 
 ## Licensing
