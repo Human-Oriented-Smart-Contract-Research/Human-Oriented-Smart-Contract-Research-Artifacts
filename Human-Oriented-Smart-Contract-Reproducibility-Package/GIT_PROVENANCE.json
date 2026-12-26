@@ -1,5 +1,5 @@
 {
-  "repository_root": \"<local-repository-root>\",
+  "repository_root": "<local-repository-root>",
   "branch": "tosem-rq2-v2-processing-scalability",
   "HEAD_revision": "d20bdd2e683d04355cc868c70196ec315ded62f9",
   "working_tree_status_at_packaging": [
